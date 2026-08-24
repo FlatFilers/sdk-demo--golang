@@ -1,0 +1,8 @@
+# .obvious/config.yml — repo policy for Obvious workers
+# Auto-detected from GitHub repo settings (FlatFilers/sdk-demo--golang) on 2026-08-24.
+
+repo: FlatFilers/sdk-demo--golang
+defaultBranch: main
+# GitHub enables merge, squash, and rebase on this repo; merge commit is the default choice.
+mergeMethod: merge
+requireHumanMerge: true
